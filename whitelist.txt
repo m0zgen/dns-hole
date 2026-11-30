@@ -1658,6 +1658,8 @@ vkontakte.ru
 vk.ru
 www.vk.ru
 m.vk.ru
+vkvideo.ru
+www.vkvideo.ru
 
 # [ Vto ]
 vto.kz
