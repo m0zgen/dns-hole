@@ -908,6 +908,12 @@ ekeitoro.siteinwp.com
 # Bazuka malware
 @brokerok.org
 
+# BadBox 2.0
+@martianinc.co
+@holadns.com
+@okamiboss.com
+@aibigdatausa.com
+
 # Testing
 @testpanw.com
 /^blockcheck[1-9][0-9]*\.system-checks\.org$/
