@@ -563,6 +563,10 @@ godaddy.com
 www.godaddy.com
 api.aws.parking.godaddy.com
 
+# [ Gofile ]
+gofile.io
+www.gofile.io
+
 # [ Golang ]
 go.dev
 pkg.go.dev
