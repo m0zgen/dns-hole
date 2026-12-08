@@ -13,6 +13,10 @@ rtc-cloud-eu1.bitrix.info
 www.1gl.ru
 vip.1gl.ru
 
+# [ 1001 bike ]
+1001-bike-parts.com
+www.1001-bike-parts.com
+
 # [ 2ip ]
 2ip.ru
 www.2ip.ru
