@@ -675,6 +675,10 @@ gnome.org
 www.gnome.org
 odrs.gnome.org
 
+# [ Hagezi ]
+hagezi.com
+www.hagezi.com
+
 # [ Harness ]
 harness.io
 www.harness.io
