@@ -1322,10 +1322,10 @@ focusgroovy.com
 /(?:^|\.)brokerok\.org$/
 
 # BadBox 2.0
-(\.|^)martianinc\.co$
-(\.|^)holadns\.com$
-(\.|^)okamiboss\.com$
-(\.|^)aibigdatausa\.com$
+/(?:^|\.)martianinc\.co$/
+/(?:^|\.)holadns\.com$/
+/(?:^|\.)okamiboss\.com$/
+/(?:^|\.)aibigdatausa\.com$/
 
 # Testing
 /(?:^|\.)testpanw\.com$/
