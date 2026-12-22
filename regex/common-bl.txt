@@ -1326,6 +1326,7 @@ focusgroovy.com
 /(?:^|\.)holadns\.com$/
 /(?:^|\.)okamiboss\.com$/
 /(?:^|\.)aibigdatausa\.com$/
+/(?:^|\.)finemob.com\.com$/
 
 # Testing
 /(?:^|\.)testpanw\.com$/
