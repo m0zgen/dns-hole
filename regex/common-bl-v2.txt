@@ -1023,6 +1023,26 @@ ekeitoro.siteinwp.com
 @ztword.com
 @zxcvbnmasdfghjkl.xyz
 
+# Proxyware
+@ipidea.net
+@ipidea.io
+@922proxy.com
+@pia-proxy.com
+@pyproxy.com
+@lunaproxy.com
+@abcproxy.com
+@cherryproxy.com
+@honeygain.com
+@pawns.app
+@iproyal.com
+@packetstream.io
+@peer2profit.com
+@traffmonetizer.com
+@repocket.co
+@earnapp.com
+@brightdata.com
+@luminati.io
+@bright-sdk.com
 
 # Testing
 @testpanw.com
