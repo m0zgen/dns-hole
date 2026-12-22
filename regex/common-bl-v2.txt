@@ -1044,6 +1044,25 @@ ekeitoro.siteinwp.com
 @luminati.io
 @bright-sdk.com
 
+# Adware / Riskware
+@mintegral.com
+@rayjump.com
+@applovin.com
+@vungle.com
+@ironsrc.com
+@supersonicads.com
+@adcolony.com
+@chartboost.com
+@inmobi.com
+@startappservice.com
+@batmobi.net
+@yeahmobi.com
+@mobvista.com
+@duapps.com
+@ksmobile.com
+@cmcm.com
+@cheetahmobile.com
+
 # Testing
 @testpanw.com
 /^blockcheck[1-9][0-9]*\.system-checks\.org$/
