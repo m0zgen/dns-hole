@@ -1063,6 +1063,19 @@ ekeitoro.siteinwp.com
 @cmcm.com
 @cheetahmobile.com
 
+# Susupicious
+@vizja.cc
+@cac.cab
+@tnjxaon.cn
+@zhulongrushuiuulai.com
+@fuckspy.cloud
+@foxdns.nl
+@squeezenetwork.com
+@martianwallet.xyz
+@qna3.ai
+@dogeord.io
+
+
 # Testing
 @testpanw.com
 /^blockcheck[1-9][0-9]*\.system-checks\.org$/
