@@ -1327,6 +1327,7 @@ focusgroovy.com
 /(?:^|\.)okamiboss\.com$/
 /(?:^|\.)aibigdatausa\.com$/
 /(?:^|\.)finemob.com\.com$/
+/(?:^|\.)weatherlive\.world$/
 
 # Testing
 /(?:^|\.)testpanw\.com$/
