@@ -33,6 +33,7 @@
 /(?:^|\.)weather\.com$/
 /(?:^|\.)wialon\.com$/
 /(?:^|\.)ntp\.org$/
+/(?:^|\.)oaiusercontent\.com$/
 
 # [ CA / Auth ]
 /(?:^|\.)comodoca\.com$/
